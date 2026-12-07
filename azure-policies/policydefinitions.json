@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T15:24:16.561Z",
+  "generatedAt": "2026-12-07T18:46:18.571Z",
   "source": "Get-AzPolicyDefinition (Azure PowerShell, live tenant scan via the scan-benoit-gaumard.io app)",
-  "totalPolicies": 2928,
+  "totalPolicies": 2929,
   "totalCategories": 102,
   "policies": [
     {
@@ -203,17 +203,6 @@
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/123a3936-f020-408a-ba0c-47873faf1534"
     },
     {
-      "name": "b7ddfbdc-1260-477d-91fd-98bd9be789a6",
-      "displayName": "[Deprecated]: API App should only be accessible over HTTPS",
-      "description": "Use of HTTPS ensures server/service authentication and protects data in transit from network layer eavesdropping attacks. We recommend all customers who are still using API Apps to implement the built-in policy called 'App Service apps should only be accessible over HTTPS', which is scoped to include API apps in addition to Web Apps.",
-      "category": "App Service",
-      "effect": "Audit",
-      "mode": "Indexed",
-      "version": "1.0.0-deprecated",
-      "policyType": "BuiltIn",
-      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/b7ddfbdc-1260-477d-91fd-98bd9be789a6"
-    },
-    {
       "name": "c85538c1-b527-4ce4-bdb4-1dabcb3fd90d",
       "displayName": "[Deprecated]: API App should only be accessible over HTTPS",
       "description": "Use of HTTPS ensures server/service authentication and protects data in transit from network layer eavesdropping attacks.",
@@ -223,6 +212,17 @@
       "version": "1.0.0-deprecated",
       "policyType": "BuiltIn",
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/c85538c1-b527-4ce4-bdb4-1dabcb3fd90d"
+    },
+    {
+      "name": "b7ddfbdc-1260-477d-91fd-98bd9be789a6",
+      "displayName": "[Deprecated]: API App should only be accessible over HTTPS",
+      "description": "Use of HTTPS ensures server/service authentication and protects data in transit from network layer eavesdropping attacks. We recommend all customers who are still using API Apps to implement the built-in policy called 'App Service apps should only be accessible over HTTPS', which is scoped to include API apps in addition to Web Apps.",
+      "category": "App Service",
+      "effect": "Audit",
+      "mode": "Indexed",
+      "version": "1.0.0-deprecated",
+      "policyType": "BuiltIn",
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/b7ddfbdc-1260-477d-91fd-98bd9be789a6"
     },
     {
       "name": "0c192fe8-9cbb-4516-85b3-0ade8bd03886",
@@ -4471,17 +4471,6 @@
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/0cfd954d-079f-447f-91bf-89889e9d1de0"
     },
     {
-      "name": "64a15c51-9797-4d6b-93a5-16b19e7de23b",
-      "displayName": "[Preview]: Azure AI Services RAI policy rewrites should target permitted destinations",
-      "description": "Require explicit and inherited RAI egress rewrite targets to use valid host and path syntax, remain within permitted destination scopes, and avoid denied destinations. Does not validate source endpoint restrictions or header credentials.",
-      "category": "Cognitive Services",
-      "effect": "Audit",
-      "mode": "All",
-      "version": "1.0.1-preview",
-      "policyType": "BuiltIn",
-      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/64a15c51-9797-4d6b-93a5-16b19e7de23b"
-    },
-    {
       "name": "a2713d30-18dc-48a3-8e2f-0966c2133989",
       "displayName": "[Preview]: Azure API Management additional gateway locations should use allowed locations",
       "description": "Restrict Azure API Management additional gateway locations to approved regions to meet data residency and sovereignty requirements. This policy evaluates secondary multi-region deployments and does not evaluate the service's primary location.",
@@ -4909,6 +4898,17 @@
       "version": "1.0.0-preview",
       "policyType": "BuiltIn",
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/bdd8bbb2-1efd-48dc-a0fd-8ddcba2e96cd"
+    },
+    {
+      "name": "d874e353-da8f-469c-9e4c-828ec6b907cc",
+      "displayName": "[Preview]: Azure Managed Instance for Apache Cassandra data centers should use allowed locations",
+      "description": "Audit Azure Managed Instance for Apache Cassandra data centers when their deployment location is not in the list of allowed locations. This policy does not evaluate the parent Cassandra cluster location.",
+      "category": "Sovereignty",
+      "effect": "Audit",
+      "mode": "All",
+      "version": "1.0.0-preview",
+      "policyType": "BuiltIn",
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/d874e353-da8f-469c-9e4c-828ec6b907cc"
     },
     {
       "name": "e1d59f09-0884-4a5b-80cc-5ec5ed5cb984",
@@ -6209,15 +6209,15 @@
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/11f7e854-02de-41b2-a10e-0bad91fcea42"
     },
     {
-      "name": "d279dbb1-e60e-4ca0-8c2f-cc7a0f46166b",
-      "displayName": "[Preview]: Microsoft Foundry hosted agents should enforce resolved RAI egress restrictions",
-      "description": "Limit outbound destinations and credential injection for Microsoft Foundry hosted agents. Require resolved RAI egress in Enforced mode with default Deny, permitted destinations/actions, reference-based headers, and explicit managed-identity audiences. Reject numeric/IP-like sources for credential-bearing Transform rules and routing-header injection. Require HTTPS for credential-bearing rewrites. Evaluates resolved configuration without exposing credentials. Does not revoke running sessions.",
+      "name": "64a15c51-9797-4d6b-93a5-16b19e7de23b",
+      "displayName": "[Preview]: Microsoft Foundry hosted agent network guardrail rewrites should target permitted destinations",
+      "description": "Check rewrite destinations when a Responsible AI (RAI) policy resource is created or updated. A Rewrite action changes an outbound request's destination. Its target host/path, including values inherited from the rule's source match, must use valid syntax, stay within permitted destinations, and avoid denied overlap. Does not require egress settings or agent attachment, or check source endpoints or header credentials.",
       "category": "Cognitive Services",
       "effect": "Audit",
-      "mode": "Microsoft.CognitiveServices.Data",
-      "version": "1.0.0-preview",
+      "mode": "All",
+      "version": "1.0.2-preview",
       "policyType": "BuiltIn",
-      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/d279dbb1-e60e-4ca0-8c2f-cc7a0f46166b"
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/64a15c51-9797-4d6b-93a5-16b19e7de23b"
     },
     {
       "name": "215c2c77-3afb-4f55-be2f-709b60dc8d53",
@@ -6240,6 +6240,17 @@
       "version": "1.0.0-preview",
       "policyType": "BuiltIn",
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/d0d9ac6c-628b-46c1-a177-eb22b12ce588"
+    },
+    {
+      "name": "d279dbb1-e60e-4ca0-8c2f-cc7a0f46166b",
+      "displayName": "[Preview]: Microsoft Foundry hosted agents should use compliant network guardrails",
+      "description": "Check the stored Responsible AI (RAI) policy referenced by a hosted agent, not just its ID. Require egress settings, Enforced runtime mode, default Deny, and permitted destinations/actions. Injected headers must use references; managed identity tokens need an explicit target resource. Block routing-header injection and numeric/IP-like Transform sources with injected headers; credential-bearing Rewrite rules must use HTTPS. Azure Policy Audit/Deny does not change runtime mode or revoke running sessions.",
+      "category": "Cognitive Services",
+      "effect": "Audit",
+      "mode": "Microsoft.CognitiveServices.Data",
+      "version": "1.0.1-preview",
+      "policyType": "BuiltIn",
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/d279dbb1-e60e-4ca0-8c2f-cc7a0f46166b"
     },
     {
       "name": "0d6d79a8-8406-4e87-814d-2dcd83b2c355",
@@ -13640,7 +13651,7 @@
       "category": "Backup",
       "effect": "DeployIfNotExists",
       "mode": "Indexed",
-      "version": "9.6.0",
+      "version": "9.7.0",
       "policyType": "BuiltIn",
       "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/83644c87-93dd-49fe-bf9f-6aff8fd0834e"
     },
