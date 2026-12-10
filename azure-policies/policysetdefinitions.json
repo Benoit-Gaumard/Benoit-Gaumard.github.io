@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T20:13:06.223Z",
+  "generatedAt": "2026-12-10T22:09:13.280Z",
   "source": "Get-AzPolicySetDefinition (Azure PowerShell, live tenant scan via the scan-benoit-gaumard.io app)",
-  "totalInitiatives": 194,
+  "totalInitiatives": 197,
   "totalCategories": 23,
   "initiatives": [
     {
@@ -7184,41 +7184,13 @@
       "displayName": "[Preview]: Data Residency for Replication across Azure Services",
       "description": "Help restrict replication, replicated backups, and data processing to approved locations and security boundaries across supported Azure services.",
       "category": "Sovereignty",
-      "version": "1.2.0-preview",
+      "version": "1.3.0-preview",
       "policyType": "BuiltIn",
-      "policyCount": 14,
+      "policyCount": 6,
       "policies": [
         {
-          "id": "0473574d-2d43-4217-aefe-941fcdf7e684",
-          "referenceId": "allowedReplicationLocationsCosmosDB",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "4778c705-6ec3-4a0e-86bb-01b7da8a5bf4",
-          "referenceId": "allowedDefaultSecondaryLocationSqlDatabase",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "9bf20ff2-0f28-47ea-ab41-0d070cf1d73b",
-          "referenceId": "allowedGeoReplicationLocationsServiceBus",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "28db9b68-6637-453e-afc5-1dbb3b16df1b",
-          "referenceId": "allowedGeoReplicationLocationsEventHubs",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "a2713d30-18dc-48a3-8e2f-0966c2133989",
-          "referenceId": "allowedReplicaLocationsAPIManagement",
+          "id": "295d6c26-bbfe-4c75-9507-b36191666f27",
+          "referenceId": "allowedPartnerLocationsSqlDatabaseReplicationLinks",
           "groupNames": [
             null
           ]
@@ -7231,34 +7203,6 @@
           ]
         },
         {
-          "id": "92af37fe-f8ff-4ebd-883d-2f80cd765f8f",
-          "referenceId": "allowedReplicaLocationsIoTDps",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "93fc07ef-f4b9-418a-9190-6e2628e72856",
-          "referenceId": "allowedSecondaryLocationsIoTHub",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "0eb02880-8961-46b2-a106-107bb2058f00",
-          "referenceId": "allowedReplicaLocationsManagedHsm",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "c58f681b-52c4-4935-820b-e2ced188a98c",
-          "referenceId": "allowedReplicaLocationsAMLRegistry",
-          "groupNames": [
-            null
-          ]
-        },
-        {
           "id": "99645d66-5f63-4f02-b947-46de4e9a040e",
           "referenceId": "allowedFailoverGroupPartnerLocationsSqlManagedDatabase",
           "groupNames": [
@@ -7266,22 +7210,22 @@
           ]
         },
         {
-          "id": "1ab7fa8d-5574-4983-97ed-2a184ca9526e",
-          "referenceId": "allowedReplicaLocationsLogAnalyticsWorkspace",
-          "groupNames": [
-            null
-          ]
-        },
-        {
-          "id": "9860282b-3c80-4538-8bd7-dbc8cf012c6e",
-          "referenceId": "allowedReplicaLocationsNetAppVolume",
-          "groupNames": [
-            null
-          ]
-        },
-        {
           "id": "e4bff06e-8af8-455b-8bec-58515205f65b",
           "referenceId": "allowedPartnerLocationsSqlFailoverGroup",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "2fec8fc1-07d3-4ee9-894c-7bb9950afaed",
+          "referenceId": "allowedReplicaLocationsDocumentIntelligence",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "d874e353-da8f-469c-9e4c-828ec6b907cc",
+          "referenceId": "allowedDataCenterLocationsCassandra",
           "groupNames": [
             null
           ]
@@ -8608,6 +8552,98 @@
         }
       ],
       "policyDefinitionId": "/providers/Microsoft.Authorization/policySetDefinitions/5e4ee281-95a3-442a-bb2a-5ef68cf5181a"
+    },
+    {
+      "name": "007862ee-7a5d-4c00-911b-8a29e9b1adc6",
+      "displayName": "[Preview]: Microsoft Foundry hosted agents and network guardrails should meet baseline egress restrictions",
+      "description": "Set destination and action restrictions once for network guardrail saves and hosted-agent version creation. A guardrail is a Responsible AI (RAI) policy resource. Baseline requires Enforced mode, default Deny, and permitted source endpoints when egress settings are saved; the agent check also requires an attached guardrail and checks rewrite destinations and header credentials. Defaults to Audit; effect overrides select Deny without changing runtime mode. Does not create guardrails or revoke sessions.",
+      "category": "Cognitive Services",
+      "version": "1.0.0-preview",
+      "policyType": "BuiltIn",
+      "policyCount": 2,
+      "policies": [
+        {
+          "id": "0cfd954d-079f-447f-91bf-89889e9d1de0",
+          "referenceId": "RaiPolicyEgressBaseline",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "d279dbb1-e60e-4ca0-8c2f-cc7a0f46166b",
+          "referenceId": "HostedAgentEgressRestrictions",
+          "groupNames": [
+            null
+          ]
+        }
+      ],
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policySetDefinitions/007862ee-7a5d-4c00-911b-8a29e9b1adc6"
+    },
+    {
+      "name": "c780c8f1-50d5-4e92-a11e-29a658cb248c",
+      "displayName": "[Preview]: Microsoft Foundry hosted agents and network guardrails should meet comprehensive egress restrictions",
+      "description": "Set destination and action restrictions once for network guardrail saves and hosted-agent version creation. A guardrail is a Responsible AI (RAI) policy resource. Adds rewrite-destination and header-credential checks at guardrail save time to the Baseline initiative. Both use the same agent check, which requires an attached, compliant guardrail. Defaults to Audit; assignment effect overrides select Deny without changing runtime mode. Does not create guardrails or revoke running sessions.",
+      "category": "Cognitive Services",
+      "version": "1.0.0-preview",
+      "policyType": "BuiltIn",
+      "policyCount": 4,
+      "policies": [
+        {
+          "id": "0cfd954d-079f-447f-91bf-89889e9d1de0",
+          "referenceId": "RaiPolicyEgressBaseline",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "64a15c51-9797-4d6b-93a5-16b19e7de23b",
+          "referenceId": "RaiPolicyEgressRewriteRestrictions",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "29be091c-88f9-419b-8ad9-82ce5dc452d3",
+          "referenceId": "RaiPolicyEgressHeaderCredentialSafety",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "d279dbb1-e60e-4ca0-8c2f-cc7a0f46166b",
+          "referenceId": "HostedAgentEgressRestrictions",
+          "groupNames": [
+            null
+          ]
+        }
+      ],
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policySetDefinitions/c780c8f1-50d5-4e92-a11e-29a658cb248c"
+    },
+    {
+      "name": "559ddc5c-0143-4274-a099-089e4f08e30c",
+      "displayName": "[Preview]: Microsoft Foundry projects, agents, and toolboxes should only use approved tools",
+      "description": "Helps organizations govern tools configured on Microsoft Foundry projects and used by agents and toolboxes with shared approved tool types, MCP endpoints, and MCP connectors. Learn more at https://aka.ms/azureaifoundry.",
+      "category": "Cognitive Services",
+      "version": "1.0.0-preview",
+      "policyType": "BuiltIn",
+      "policyCount": 2,
+      "policies": [
+        {
+          "id": "28ac7e41-28d9-425f-9659-3e127cbc2eb4",
+          "referenceId": "AllowProjectTools",
+          "groupNames": [
+            null
+          ]
+        },
+        {
+          "id": "e7352ad2-6c86-4a07-9573-47f67b557ba8",
+          "referenceId": "AllowAgentAndToolboxTools",
+          "groupNames": [
+            null
+          ]
+        }
+      ],
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policySetDefinitions/559ddc5c-0143-4274-a099-089e4f08e30c"
     },
     {
       "name": "336cb876-5cb8-4795-b9d1-bd9323d3487e",
