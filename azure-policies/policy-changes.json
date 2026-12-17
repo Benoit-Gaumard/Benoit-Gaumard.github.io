@@ -1,10 +1,3085 @@
 {
-  "generatedAt": "2026-12-16T16:51:11.589Z",
+  "generatedAt": "2026-12-17T12:36:49.326Z",
   "source": "Diff between two consecutive runs of azure-policies/fetch-updates.ps1",
   "retentionDays": 180,
-  "lastRunEntries": 0,
-  "totalEntries": 249,
+  "lastRunEntries": 64,
+  "totalEntries": 313,
   "entries": [
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "5eaa16b4-81f2-4354-aef3-2d77288e396e",
+      "displayName": "[Deprecated]: Control the use of PostgreSql in a Virtual Enclave",
+      "category": "VirtualEnclaves",
+      "fields": [
+        {
+          "field": "displayName",
+          "from": "[Preview]: Control the use of PostgreSql in a Virtual Enclave",
+          "to": "[Deprecated]: Control the use of PostgreSql in a Virtual Enclave"
+        },
+        {
+          "field": "version",
+          "from": "1.0.0-preview",
+          "to": "1.0.1-deprecated"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 10,
+        "afterCount": 10,
+        "added": [],
+        "removed": []
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "3c28c64f-9636-46e3-8ae6-8e585b85870e",
+      "displayName": "[Deprecated]: Control the use of PostgreSQL in Mission Platforms",
+      "category": "Mission",
+      "fields": [
+        {
+          "field": "displayName",
+          "from": "Control the use of PostgreSQL in Mission Platforms",
+          "to": "[Deprecated]: Control the use of PostgreSQL in Mission Platforms"
+        },
+        {
+          "field": "version",
+          "from": "1.0.0",
+          "to": "1.0.1-deprecated"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 11,
+        "afterCount": 11,
+        "added": [],
+        "removed": []
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "f15f4d95-c59c-4395-9317-be6978d0743f",
+      "displayName": "[Preview]: Enforce Encryption-at-Rest with Customer Managed Keys (CMK) across Azure Services",
+      "category": "Sovereignty",
+      "fields": [
+        {
+          "field": "version",
+          "from": "2.1.0-preview",
+          "to": "2.2.0-preview"
+        },
+        {
+          "field": "policyCount",
+          "from": "55",
+          "to": "54"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 55,
+        "afterCount": 54,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "customerManagedKeysOnPostgreSQL",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "c7c0ab87-63da-4706-ba95-ff564e38402b",
+      "displayName": "[Preview]: Enforce Encryption-in-Transit across Azure Services - HTTPS",
+      "category": "Sovereignty",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.1.0-preview",
+          "to": "1.2.0-preview"
+        },
+        {
+          "field": "policyCount",
+          "from": "19",
+          "to": "18"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 19,
+        "afterCount": 18,
+        "added": [],
+        "removed": [
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "sslOnPostgreSQLServers",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "b71f6054-d890-4c78-b809-2ae9dc6a0cfc",
+      "displayName": "[Preview]: Private Endpoint configured across Azure Services",
+      "category": "Sovereignty",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0-preview",
+          "to": "1.3.0-preview"
+        },
+        {
+          "field": "policyCount",
+          "from": "54",
+          "to": "53"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 54,
+        "afterCount": 53,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "privateEndpointOnPostgreSQLServers",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "a3d07baa-2640-4810-9814-c8c4bbfc21a6",
+      "displayName": "[Preview]: Restrict Public Network Access across Azure Services",
+      "category": "Sovereignty",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0-preview",
+          "to": "1.3.0-preview"
+        },
+        {
+          "field": "policyCount",
+          "from": "60",
+          "to": "59"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 60,
+        "afterCount": 59,
+        "added": [],
+        "removed": [
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "disablePublicNetworkAccessOnPostgreSQLServers",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "f1535064-3294-48fa-94e2-6e83095a5c08",
+      "displayName": "Audit Public Network Access",
+      "category": "SDN",
+      "fields": [
+        {
+          "field": "version",
+          "from": "4.3.0",
+          "to": "4.4.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "34",
+          "to": "33"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 34,
+        "afterCount": 33,
+        "added": [],
+        "removed": [
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "AuditPublicNetworkAccessForPostgreSQLServers",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "770977b7-fceb-4c16-9d09-b7484fb8eef2",
+      "displayName": "Brazilian General Data Protection Law (LGPD) 2018",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.1.0",
+          "to": "1.2.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "18",
+          "to": "17"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 18,
+        "afterCount": 17,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "f8f5293d-df94-484a-a3e7-6b422a999d91",
+      "displayName": "Canada Federal PBMM 3-1-2020",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.7.0",
+          "to": "1.8.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "189",
+          "to": "184"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 189,
+        "afterCount": 184,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "fe7782e4-6ff3-4e39-8d8a-64b6f7b82c85",
+      "displayName": "CIS Azure Foundations v2.1.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.1.0",
+          "to": "1.2.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "31",
+          "to": "29"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 31,
+        "afterCount": 29,
+        "added": [],
+        "removed": [
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "470a962c-86a0-433b-803a-3c176b5ce79c",
+      "displayName": "CIS Azure Foundations v3.0.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.3.0",
+          "to": "1.4.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "53",
+          "to": "47"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 53,
+        "afterCount": 47,
+        "added": [],
+        "removed": [
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "046796ef-e8a7-4398-bbe9-cce970b1a3ae",
+      "displayName": "CIS Controls v8.1",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.7.0",
+          "to": "1.8.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "167",
+          "to": "164"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 167,
+        "afterCount": 164,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "1a5bb27d-173f-493e-9568-eb56638dde4d",
+      "displayName": "CIS Microsoft Azure Foundations Benchmark v1.1.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "16.12.0",
+          "to": "16.13.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "151",
+          "to": "146"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 151,
+        "afterCount": 146,
+        "added": [],
+        "removed": [
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "CISv110x4x12",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "CISv110x4x13",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "CISv110x4x14",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "CISv110x4x15",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "CISv110x4x17",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "612b5213-9160-4969-8578-1518bd2a000c",
+      "displayName": "CIS Microsoft Azure Foundations Benchmark v1.3.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "8.16.0",
+          "to": "8.17.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "167",
+          "to": "162"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 167,
+        "afterCount": 162,
+        "added": [],
+        "removed": [
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "c3f5c4d9-9a1d-4a99-85c0-7f93e384d5c5",
+      "displayName": "CIS Microsoft Azure Foundations Benchmark v1.4.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.15.0",
+          "to": "1.16.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "166",
+          "to": "161"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 166,
+        "afterCount": 161,
+        "added": [],
+        "removed": [
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "06f19060-9e68-4070-92ca-f15cc126059e",
+      "displayName": "CIS Microsoft Azure Foundations Benchmark v2.0.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.10.0",
+          "to": "1.11.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "108",
+          "to": "101"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 108,
+        "afterCount": 101,
+        "added": [],
+        "removed": [
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "4e50fd13-098b-3206-61d6-d1d78205cb45",
+      "displayName": "CMMC 2.0 Level 2",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "2.24.0",
+          "to": "2.25.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "214",
+          "to": "208"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 214,
+        "afterCount": 208,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "b5629c75-5c77-4422-87b9-2509e680f8de",
+      "displayName": "CMMC Level 3",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "11.16.0",
+          "to": "11.17.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "142",
+          "to": "138"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 142,
+        "afterCount": 138,
+        "added": [],
+        "removed": [
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "e77fc0b3-f7e9-4c58-bc13-cb753ed8e46e",
+      "displayName": "Configure Advanced Threat Protection to be enabled on open-source relational databases",
+      "category": "Security Center",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "5",
+          "to": "4"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 5,
+        "afterCount": 4,
+        "added": [],
+        "removed": [
+          {
+            "id": "db048e65-913c-49f9-bb5f-1084184671d3",
+            "referenceId": "deployAtpOnAzureDatabaseForPostgreSqlServer",
+            "displayName": "[Deprecated]: Configure Advanced Threat Protection to be enabled on Azure database for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "8791506a-dec4-497a-a83f-3abfde37c400",
+      "displayName": "CSA CSA Cloud Controls Matrix v4.0.12",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "201",
+          "to": "197"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 201,
+        "afterCount": 197,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "b2f588d7-1ed5-47c7-977d-b93dff520c4c",
+      "displayName": "Cyber Essentials v3.1",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "106",
+          "to": "103"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 106,
+        "afterCount": 103,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "a4087154-2edb-4329-b56a-1cc986807f3c",
+      "displayName": "Cybersecurity Maturity Model Certification (CMMC) Level 2 v1.9.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.8.0",
+          "to": "1.9.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "199",
+          "to": "195"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 199,
+        "afterCount": 195,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "f9c0485f-da8e-43b5-961e-58ebd54b907c",
+      "displayName": "DORA 2022 2554",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.6.0",
+          "to": "1.7.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "134",
+          "to": "128"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 134,
+        "afterCount": 128,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "85175a36-2f12-419a-96b4-18d5b0096531",
+      "displayName": "Enable allLogs category group resource logging for supported resources to Event Hub",
+      "category": "Monitoring",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.1.0",
+          "to": "1.2.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "139",
+          "to": "138"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 139,
+        "afterCount": 138,
+        "added": [],
+        "removed": [
+          {
+            "id": "3d7d0cc7-bd72-4f41-bf55-0be57faa3883",
+            "referenceId": "dbforpostgresql-servers",
+            "displayName": "[Deprecated]: Enable logging by category group for microsoft.dbforpostgresql/servers to Event Hub"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "0884adba-2312-4468-abeb-5422caed1038",
+      "displayName": "Enable allLogs category group resource logging for supported resources to Log Analytics",
+      "category": "Monitoring",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.1.0",
+          "to": "1.2.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "139",
+          "to": "138"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 139,
+        "afterCount": 138,
+        "added": [],
+        "removed": [
+          {
+            "id": "bbdbb83b-cbfe-49f7-b7d1-1126630a68b7",
+            "referenceId": "dbforpostgresql-servers",
+            "displayName": "[Deprecated]: Enable logging by category group for microsoft.dbforpostgresql/servers to Log Analytics"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "b6b86da9-e527-49de-ac59-6af0a9db10b8",
+      "displayName": "Enable allLogs category group resource logging for supported resources to storage",
+      "category": "Monitoring",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.1.0",
+          "to": "1.2.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "139",
+          "to": "138"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 139,
+        "afterCount": 138,
+        "added": [],
+        "removed": [
+          {
+            "id": "69d4fcec-8426-426a-ad48-439fd3b14e9e",
+            "referenceId": "dbforpostgresql-servers",
+            "displayName": "[Deprecated]: Enable logging by category group for microsoft.dbforpostgresql/servers to Storage"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "42346945-b531-41d8-9e46-f95057672e88",
+      "displayName": "EU 2022/2555 (NIS2) 2022",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.8.0",
+          "to": "1.9.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "179",
+          "to": "174"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 179,
+        "afterCount": 174,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "7326812a-86a4-40c8-af7c-8945de9c4913",
+      "displayName": "EU General Data Protection Regulation (GDPR) 2016/679",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "279",
+          "to": "273"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 279,
+        "afterCount": 273,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "7379ef4c-89b0-48b6-a5cc-fd3a75eaef93",
+      "displayName": "Evaluate Private Link Usage Across All Supported Azure Resources",
+      "category": "SDN",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "28",
+          "to": "27"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 28,
+        "afterCount": 27,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "AuditPrivateEndpointForAzurePostgreSQLDB",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "4fcabc2a-30b2-4ba5-9fbb-b1a4e08fb721",
+      "displayName": "FBI Criminal Justice Information Services (CJIS) v5.9.5",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "211",
+          "to": "207"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 211,
+        "afterCount": 207,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "d5264498-16f4-418a-b659-fa7ef418175f",
+      "displayName": "FedRAMP High",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "17.22.0",
+          "to": "17.23.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "707",
+          "to": "701"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 707,
+        "afterCount": 701,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "geoRedundantBackupShouldBeEnabledForAzureDatabaseForPostgreSQL",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "e95f5a9f-57ad-4d03-bb0b-b1d16db93693",
+      "displayName": "FedRAMP Moderate",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "17.21.0",
+          "to": "17.22.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "638",
+          "to": "632"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 638,
+        "afterCount": 632,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "1d5dbdd5-6f93-43ce-a939-b19df3753cf7",
+      "displayName": "FFIEC CAT 2017",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.6.0",
+          "to": "1.7.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "131",
+          "to": "129"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 131,
+        "afterCount": 129,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "e0d47b75-5d99-442a-9d60-07f2595ab095",
+      "displayName": "HITRUST CSF v11.3",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "215",
+          "to": "210"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 215,
+        "afterCount": 210,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "a169a624-5599-4385-a696-c8d643089fab",
+      "displayName": "HITRUST/HIPAA",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "14.15.0",
+          "to": "14.16.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "586",
+          "to": "584"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 586,
+        "afterCount": 584,
+        "added": [],
+        "removed": [
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "enforceSSLConnectionShouldBeEnabledForPostgreSQLDatabaseServers",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "geoRedundantBackupShouldBeEnabledForAzureDatabaseForPostgreSQL",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "5e4ff661-23bf-42fa-8e3a-309a55091cc7",
+      "displayName": "ISO/IEC 27001 2022",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.3.0",
+          "to": "1.4.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "58",
+          "to": "57"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 58,
+        "afterCount": 57,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "e3030e83-88d5-4f23-8734-6577a2c97a32",
+      "displayName": "ISO/IEC 27002 2022",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.8.0",
+          "to": "1.9.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "145",
+          "to": "143"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 145,
+        "afterCount": 143,
+        "added": [],
+        "removed": [
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "f48ecfa6-581c-43f9-8141-cd4adc72cf26",
+      "displayName": "ISO/IEC 27017 2015",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.7.0",
+          "to": "1.8.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "91",
+          "to": "88"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 91,
+        "afterCount": 88,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "e0782c37-30da-4a78-9f92-50bfe7aa2553",
+      "displayName": "K ISMS P 2023",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "2.1.0",
+          "to": "2.2.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "413",
+          "to": "400"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 413,
+        "afterCount": 400,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "3c14b034-bcb6-4905-94e7-5b8e98a47b65",
+            "referenceId": "3c14b034-bcb6-4905-94e7-5b8e98a47b65",
+            "displayName": "[Deprecated]: PostgreSQL server should use a virtual network service endpoint"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "displayName": "[Deprecated]: Log duration should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "1f3afdf9-d0c9-4c3d-847f-89da613e70a8",
+      "displayName": "Microsoft cloud security benchmark",
+      "category": "Security Center",
+      "fields": [
+        {
+          "field": "version",
+          "from": "57.60.0",
+          "to": "57.61.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "216",
+          "to": "210"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 216,
+        "afterCount": 210,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "bringYourOwnKeyDataProtectionShouldBeEnabledForPostgreSqlServersMonitoringEffect",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "enforceSSLConnectionShouldBeEnabledForPostgresqlDatabaseServersMonitoringEffect",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "georedundantBackupShouldBeEnabledForAzureDatabaseForPostgresqlMonitoringEffect",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "postgreSqlServerADAdminisMonitoring",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "privateEndpointShouldBeEnabledForPostgresqlServersMonitoringEffect",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "publicNetworkAccessShouldBeDisabledForPostgreSqlServersMonitoringEffect",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "e3ec7e09-768c-4b64-882c-fcada3772047",
+      "displayName": "Microsoft cloud security benchmark v2",
+      "category": "Security Center",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.8.0",
+          "to": "1.9.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "718",
+          "to": "709"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 718,
+        "afterCount": 709,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "bringYourOwnKeyDataProtectionShouldBeEnabledForPostgreSqlServersMonitoringEffect",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "enforceSSLConnectionShouldBeEnabledForPostgresqlDatabaseServersMonitoringEffect",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "georedundantBackupShouldBeEnabledForAzureDatabaseForPostgresqlMonitoringEffect",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "InfrastructureEncryptionDatabasePostgresqlServers",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "postgreSQL_ConnectionThrottling_Enabled_Audit",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "3c14b034-bcb6-4905-94e7-5b8e98a47b65",
+            "referenceId": "postgreSQL_VirtualNetworkServiceEndpoint_Audit",
+            "displayName": "[Deprecated]: PostgreSQL server should use a virtual network service endpoint"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "postgreSqlServerADAdminisMonitoring",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "privateEndpointShouldBeEnabledForPostgresqlServersMonitoringEffect",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "publicNetworkAccessShouldBeDisabledForPostgreSqlServersMonitoringEffect",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "6d220abf-cf6f-4b17-8f7e-0644c4cc84b4",
+      "displayName": "NCSC Cyber Assurance Framework (CAF) v3.2",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.6.0",
+          "to": "1.7.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "71",
+          "to": "70"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 71,
+        "afterCount": 70,
+        "added": [],
+        "removed": [
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "4f5b1359-4f8e-4d7c-9733-ea47fcde891e",
+      "displayName": "New Zealand ISM",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.11.0",
+          "to": "1.12.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "205",
+          "to": "197"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 205,
+        "afterCount": 197,
+        "added": [],
+        "removed": [
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "A Microsoft Entra administrator should be provisioned for PostgreSQL servers",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "Connection throttling should be enabled for PostgreSQL database servers",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "Disconnections should be logged for PostgreSQL database servers.",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "Enforce SSL connection should be enabled for PostgreSQL database servers",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "Log connections should be enabled for PostgreSQL database servers",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "PostgreSQL servers should use customer-managed keys to encrypt data at rest",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "Private endpoint should be enabled for PostgreSQL servers",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "Public network access should be disabled for PostgreSQL servers",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "32ff9e30-4725-4ca7-ba3a-904a7721ee87",
+      "displayName": "NIS2",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "236",
+          "to": "235"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 236,
+        "afterCount": 235,
+        "added": [],
+        "removed": [
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "Geo-redundant backup should be enabled for Azure Database for PostgreSQL",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "38916c43-6876-4971-a4b1-806aa7e55ccc",
+      "displayName": "NIST 800-171 R3",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "205",
+          "to": "201"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 205,
+        "afterCount": 201,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "184a0e05-7b06-4a68-bbbe-13b8353bc613",
+      "displayName": "NIST CSF v2.0",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.7.0",
+          "to": "1.8.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "102",
+          "to": "100"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 102,
+        "afterCount": 100,
+        "added": [],
+        "removed": [
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "03055927-78bd-4236-86c0-f36125a10dc9",
+      "displayName": "NIST SP 800-171 Rev. 2",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "15.24.0",
+          "to": "15.25.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "432",
+          "to": "426"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 432,
+        "afterCount": 426,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "60205a79-6280-4e20-a147-e2011e09dc78",
+      "displayName": "NIST SP 800-53 R5.1.1",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "219",
+          "to": "214"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 219,
+        "afterCount": 214,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "cf25b9c1-bd23-4eb6-bd2c-f4f3ac644a5f",
+      "displayName": "NIST SP 800-53 Rev. 4",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "17.21.0",
+          "to": "17.22.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "708",
+          "to": "702"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 708,
+        "afterCount": 702,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "179d1daa-458f-4e47-8086-2a68d0d6c38f",
+      "displayName": "NIST SP 800-53 Rev. 5",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "14.21.0",
+          "to": "14.22.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "693",
+          "to": "687"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 693,
+        "afterCount": 687,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "6ce73208-883e-490f-a2ac-44aac3b3687f",
+      "displayName": "NL BIO Cloud Theme",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.17.0",
+          "to": "1.18.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "227",
+          "to": "222"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 227,
+        "afterCount": 222,
+        "added": [],
+        "removed": [
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "EnforceSSLConnectionShouldBeEnabledForPostgresqlDatabaseServers",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "Geo-redundantbackupshouldbeenabledforAzureDatabaseforPostgreSQL",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "InfrastructureEncryptionShouldBeEnabledForAzureDatabaseForPostgresqlServers",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "PostgresqlServersShouldUseCustomerManagedKeysToEncryptDataAtRest",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "PublicNetworkAccessShouldBeDisabledForPostgresqlServers",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "d8b2ffbe-c6a8-4622-965d-4ade11d1d2ee",
+      "displayName": "NL BIO Cloud Theme V2",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "2.10.0",
+          "to": "2.11.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "277",
+          "to": "270"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 277,
+        "afterCount": 270,
+        "added": [],
+        "removed": [
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "A Microsoft Entra administrator should be provisioned for PostgreSQL servers",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "Enforce SSL connection should be enabled for PostgreSQL database servers",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "Geo-redundant backup should be enabled for Azure Database for PostgreSQL",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "PostgreSQL servers should use customer-managed keys to encrypt data at rest",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "Private endpoint should be enabled for PostgreSQL servers",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "Public network access should be disabled for PostgreSQL servers",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "4476df0a-18ab-4bfe-b6ad-cccae1cf320f",
+      "displayName": "NZISM v3.7",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.10.0",
+          "to": "1.11.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "208",
+          "to": "203"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 208,
+        "afterCount": 203,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "a06d5deb-24aa-4991-9d58-fa7563154e31",
+      "displayName": "PCI DSS v4.0.1",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.8.0",
+          "to": "1.9.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "201",
+          "to": "197"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 201,
+        "afterCount": 197,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "d0d5578d-cc08-2b22-31e3-f525374f235a",
+      "displayName": "Reserve Bank of India - IT Framework for Banks",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.22.0",
+          "to": "1.23.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "146",
+          "to": "140"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 146,
+        "afterCount": 140,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "displayName": "[Deprecated]: Log duration should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "7f89f09c-48c1-f28d-1bd5-84f3fb22f86c",
+      "displayName": "Reserve Bank of India - IT Framework for NBFC",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "2.20.0",
+          "to": "2.21.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "112",
+          "to": "104"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 112,
+        "afterCount": 104,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "displayName": "[Deprecated]: Log duration should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "97a6d4f1-3bed-4cf4-ac5b-0e444c0408d6",
+      "displayName": "RMIT Malaysia",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "9.21.0",
+          "to": "9.22.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "182",
+          "to": "170"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 182,
+        "afterCount": 170,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "referenceId": "24fba194-95d6-48c0-aea7-f65bf859c598",
+            "displayName": "[Deprecated]: Infrastructure encryption should be enabled for Azure Database for PostgreSQL servers"
+          },
+          {
+            "id": "3c14b034-bcb6-4905-94e7-5b8e98a47b65",
+            "referenceId": "3c14b034-bcb6-4905-94e7-5b8e98a47b65",
+            "displayName": "[Deprecated]: PostgreSQL server should use a virtual network service endpoint"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "referenceId": "5345bb39-67dc-4960-a1bf-427e16b9a0bd",
+            "displayName": "[Deprecated]: Connection throttling should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e43d",
+            "displayName": "[Deprecated]: Log checkpoints should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e442",
+            "displayName": "[Deprecated]: Log connections should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e8f3",
+            "displayName": "[Deprecated]: Log duration should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "5757cf73-35d1-46d4-8c78-17b7ddd6076a",
+      "displayName": "Sarbanes Oxley Act 2022",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "89",
+          "to": "85"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 89,
+        "afterCount": 85,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "4054785f-702b-4a98-9215-009cbd58b141",
+      "displayName": "SOC 2 Type 2",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.13.0",
+          "to": "1.14.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "306",
+          "to": "303"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 306,
+        "afterCount": 303,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "53ad89f5-8542-49e9-ba81-1cbd686e0d52",
+      "displayName": "SOC 2023",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "219",
+          "to": "214"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 219,
+        "afterCount": 214,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "03de05a4-c324-4ccd-882f-a814ea8ab9ea",
+      "displayName": "Sovereignty Baseline - Confidential Policies",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.2.0",
+          "to": "1.3.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "22",
+          "to": "21"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 22,
+        "afterCount": 21,
+        "added": [],
+        "removed": [
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "CustomerManagedKeysOnPostgreSQLServersForDataAtRest",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "175daf90-21e1-4fec-b745-7b4c909aa94c",
+      "displayName": "Spain ENS",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.11.0",
+          "to": "1.12.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "821",
+          "to": "818"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 821,
+        "afterCount": 818,
+        "added": [],
+        "removed": [
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "Geo-redundantBackupShouldBeEnabledForAzureDatabaseForPostgresql",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "3c14b034-bcb6-4905-94e7-5b8e98a47b65",
+            "referenceId": "PostgresqlServerShouldUseAVirtualNetworkServiceEndpoint",
+            "displayName": "[Deprecated]: PostgreSQL server should use a virtual network service endpoint"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "PublicNetworkAccessShouldBeDisabledForPostgresqlServers",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "abf84fac-f817-a70c-14b5-47eec767458a",
+      "displayName": "SWIFT CSP-CSCF v2021",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "4.18.0",
+          "to": "4.19.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "116",
+          "to": "111"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 116,
+        "afterCount": 111,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "referenceId": "48af4db5-9b8b-401c-8e74-076be876a430",
+            "displayName": "[Deprecated]: Geo-redundant backup should be enabled for Azure Database for PostgreSQL"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          },
+          {
+            "id": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "referenceId": "d158790f-bfb0-486c-8631-2dc6b4e8e6af",
+            "displayName": "[Deprecated]: Enforce SSL connection should be enabled for PostgreSQL database servers"
+          },
+          {
+            "id": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "referenceId": "eb6f77b9-bd53-4e35-a23d-7f65d5f0e446",
+            "displayName": "[Deprecated]: Disconnections should be logged for PostgreSQL database servers."
+          }
+        ]
+      }
+    },
+    {
+      "detectedAt": "2026-12-17T12:36:49.326Z",
+      "kind": "initiative",
+      "change": "modified",
+      "name": "7499005e-df5a-45d9-810f-041cf346678c",
+      "displayName": "SWIFT Customer Security Controls Framework 2024",
+      "category": "Regulatory Compliance",
+      "fields": [
+        {
+          "field": "version",
+          "from": "1.9.0",
+          "to": "1.10.0"
+        },
+        {
+          "field": "policyCount",
+          "from": "192",
+          "to": "188"
+        }
+      ],
+      "composition": {
+        "status": "compared",
+        "beforeCount": 192,
+        "afterCount": 188,
+        "added": [],
+        "removed": [
+          {
+            "id": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "referenceId": "0564d078-92f5-4f97-8398-b9f58a51f70b",
+            "displayName": "[Deprecated]: Private endpoint should be enabled for PostgreSQL servers"
+          },
+          {
+            "id": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "referenceId": "18adea5e-f416-4d0f-8aa8-d24321e3e274",
+            "displayName": "[Deprecated]: PostgreSQL servers should use customer-managed keys to encrypt data at rest"
+          },
+          {
+            "id": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "referenceId": "b4dec045-250a-48c2-b5cc-e0c4eec8b5b4",
+            "displayName": "[Deprecated]: A Microsoft Entra administrator should be provisioned for PostgreSQL servers"
+          },
+          {
+            "id": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "referenceId": "b52376f7-9612-48a1-81cd-1ffe4b61032c",
+            "displayName": "[Deprecated]: Public network access should be disabled for PostgreSQL servers"
+          }
+        ]
+      }
+    },
     {
       "detectedAt": "2026-12-10T22:09:01.165Z",
       "kind": "policy",
